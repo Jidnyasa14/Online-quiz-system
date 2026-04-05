@@ -1,0 +1,8 @@
+<?php
+$con = mysqli_connect("localhost", "root", "", "exam");
+
+// Check connection
+if (!$con) {
+    die("Connection failed: " . mysqli_connect_error());
+}
+?>
